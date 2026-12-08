@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-nfcf-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/app_name">
+    <!-- FeliCa System Code 90E3 -->
+    <system-code-filter android:name="90E3" />
+    <!-- Android OS HCE-F requires NFCID2 filter to start with prefix 02FE -->
+    <nfcid2-filter android:name="02FE000000000000" />
+</host-nfcf-service>
